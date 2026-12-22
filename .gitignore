@@ -1,0 +1,36 @@
+# Gradle, Kotlin und Build-Ausgaben
+/.gradle/
+/.kotlin/
+/build/
+/public/
+/out/
+*.log
+hs_err_pid*
+replay_pid*
+
+# Lokale IDE- und Betriebssystemdateien
+/.idea/
+/.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# SoPra-CI der universitären Vorlage
+/.gitlab-ci.yml
+/analyse.env
+/test.env
+
+# Lokale Konfiguration und Zugangsdaten
+local.properties
+gradle-local.properties
+gradle.properties.local
+.env
+.env.*
+!.env.example
+*.local
+*.pem
+*.key
+*.jks
+*.keystore
+*.p12
+*.pfx

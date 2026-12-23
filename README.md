@@ -16,6 +16,31 @@ A desktop board game adaptation developed as part of a collaborative software en
 - Settings menu with independent music and sound controls
 - Automated testing
 
+## Screenshots
+
+<table>
+  <tr>
+    <td align="center">
+      <strong>Gameplay</strong><br>
+      <img src="docs/screenshots/gameplay.png" alt="Gameplay view" width="480">
+    </td>
+    <td align="center">
+      <strong>Card Market</strong><br>
+      <img src="docs/screenshots/card-market.png" alt="Card market view" width="480">
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <strong>Deck Overview</strong><br>
+      <img src="docs/screenshots/deck-overview.png" alt="Deck overview" width="480">
+    </td>
+    <td align="center">
+      <strong>Settings Menu</strong><br>
+      <img src="docs/screenshots/settings-menu.png" alt="Settings menu" width="480">
+    </td>
+  </tr>
+</table>
+
 ## Technologies
 
 | Category | Technologies |
